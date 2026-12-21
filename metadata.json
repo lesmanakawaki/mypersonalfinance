@@ -1,0 +1,6 @@
+{
+  "name": "My Personal Finance",
+  "description": "Aplikasi pencatatan keuangan pribadi offline-first PWA untuk mengelola transaksi, dompet, anggaran, statistik, dan laporan keuangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
